@@ -1,0 +1,301 @@
+log_id,vehicle_id,issue_description,reported_time,resolved_time,repair_cost,vehicle_type,model,current_status,purchase_date
+1,329,Dead Battery,2026-06-22 06:30:44,2026-06-23 11:30:44,127.92,Scooter,Velocita V1,Available,2024-08-23
+2,260,Dead Battery,2025-09-10 16:18:53,2025-09-11 04:18:53,133.27,E-Bike,Cruiser Pro,Available,2026-04-18
+3,83,Dead Battery,2025-10-11 06:09:45,2025-10-12 00:09:45,43.11,E-Bike,Cruiser Pro,In-Use,2024-09-17
+4,452,Dead Battery,2025-09-13 15:28:35,2025-09-13 20:28:35,136.66,E-Bike,Cruiser Pro,In-Use,2026-05-22
+5,90,Software Glitch,2025-09-11 00:52:25,2025-09-12 13:52:25,55.81,E-Bike,Cruiser Pro,Maintenance,2025-04-20
+6,188,Brake Malfunction,2025-12-10 17:39:25,2025-12-11 03:39:25,58.52,Scooter,Velocita V1,Available,2026-05-21
+7,209,Software Glitch,2025-07-11 13:00:51,2025-07-11 19:00:51,19.36,Scooter,Velocita V1,Lost,2025-08-04
+8,415,Flat Tire,2026-01-28 09:06:10,2026-01-30 05:06:10,96.31,E-Bike,Cruiser Pro,Available,2026-01-24
+9,37,Vandalism/Graffiti,2026-03-16 15:47:46,2026-03-18 05:47:46,58.04,Scooter,Velocita V1,In-Use,2024-09-14
+10,435,Brake Malfunction,2026-06-09 11:54:22,2026-06-09 13:54:22,59.98,E-Bike,Cruiser Pro,Lost,2025-08-11
+11,30,Software Glitch,2025-11-27 15:35:33,2025-11-28 18:35:33,114.98,E-Bike,Cruiser Pro,In-Use,2024-07-23
+12,39,Software Glitch,2026-05-29 12:21:58,2026-05-30 02:21:58,25.13,Scooter,Velocita V1,In-Use,2024-11-28
+13,184,Software Glitch,2025-11-26 11:55:13,2025-11-27 08:55:13,50.34,E-Bike,Cruiser Pro,In-Use,2025-01-23
+14,418,Brake Malfunction,2026-02-08 21:04:57,2026-02-10 00:04:57,95.45,E-Bike,Cruiser Pro,Available,2024-10-27
+15,46,Brake Malfunction,2025-11-30 01:49:43,2025-12-01 02:49:43,114.18,Scooter,Velocita V1,Available,2026-04-14
+16,497,Vandalism/Graffiti,2025-11-26 07:29:33,2025-11-27 20:29:33,68.51,E-Bike,Cruiser Pro,In-Use,2025-08-31
+17,405,Software Glitch,2026-05-31 08:27:24,2026-06-01 06:27:24,21.7,E-Bike,Cruiser Pro,Available,2025-10-28
+18,481,Vandalism/Graffiti,2026-06-25 10:26:53,2026-06-27 07:26:53,76.78,Scooter,Velocita V1,Available,2026-01-17
+19,358,Software Glitch,2026-03-23 22:55:38,2026-03-25 12:55:38,142.13,Scooter,Velocita V1,In-Use,2025-08-24
+20,129,Flat Tire,2026-02-25 17:21:46,2026-02-26 10:21:46,43.35,E-Bike,Cruiser Pro,Available,2024-12-16
+21,39,Brake Malfunction,2025-10-05 16:06:53,2025-10-06 06:06:53,80.26,Scooter,Velocita V1,In-Use,2024-11-28
+22,428,Dead Battery,2025-09-12 19:57:45,2025-09-13 00:57:45,145.75,E-Bike,Cruiser Pro,Maintenance,2026-05-13
+23,279,Brake Malfunction,2025-09-02 10:25:33,2025-09-04 02:25:33,23.76,E-Bike,Cruiser Pro,In-Use,2025-03-13
+24,321,Software Glitch,2026-05-10 21:40:33,2026-05-12 11:40:33,72.45,Scooter,Velocita V1,In-Use,2025-02-16
+25,4,Dead Battery,2026-02-03 00:38:43,2026-02-03 17:38:43,57.98,Scooter,Velocita V1,In-Use,2025-07-26
+26,369,Flat Tire,2026-05-06 07:16:41,2026-05-06 17:16:41,58.66,E-Bike,Cruiser Pro,In-Use,2024-12-09
+27,355,Vandalism/Graffiti,2026-06-20 19:49:07,2026-06-21 20:49:07,124.09,Scooter,Velocita V1,Available,2025-02-17
+28,363,Vandalism/Graffiti,2025-10-29 11:47:34,2025-10-29 23:47:34,85.73,Scooter,Velocita V1,In-Use,2025-09-01
+29,275,Dead Battery,2026-06-11 01:12:14,2026-06-12 22:12:14,30.04,Scooter,Velocita V1,Lost,2025-04-30
+30,60,Software Glitch,2026-05-26 04:45:52,2026-05-27 05:45:52,67.42,Scooter,Velocita V1,In-Use,2026-03-12
+31,41,Vandalism/Graffiti,2025-09-11 04:02:04,2025-09-11 10:02:04,68.66,E-Bike,Cruiser Pro,In-Use,2025-12-01
+32,183,Software Glitch,2025-10-07 05:52:42,2025-10-07 21:52:42,46.38,Scooter,Velocita V1,In-Use,2025-11-05
+33,281,Flat Tire,2025-09-12 23:40:57,2025-09-13 16:40:57,45.42,E-Bike,Cruiser Pro,In-Use,2025-10-20
+34,216,Flat Tire,2026-05-27 02:18:59,2026-05-28 20:18:59,111.28,E-Bike,Cruiser Pro,In-Use,2026-05-16
+35,295,Brake Malfunction,2025-08-12 02:42:36,2025-08-13 02:42:36,64.57,E-Bike,Cruiser Pro,In-Use,2026-05-20
+36,16,Software Glitch,2025-09-08 11:27:07,2025-09-09 20:27:07,146.01,Scooter,Velocita V1,Available,2026-01-18
+37,375,Dead Battery,2025-11-07 21:14:06,2025-11-09 18:14:06,99.84,Scooter,Velocita V1,Available,2025-07-22
+38,268,Flat Tire,2025-07-17 06:59:04,2025-07-17 22:59:04,80.89,E-Bike,Cruiser Pro,Available,2025-09-22
+39,95,Flat Tire,2026-03-19 12:58:56,2026-03-20 20:58:56,42.3,E-Bike,Cruiser Pro,Available,2024-09-25
+40,24,Flat Tire,2026-02-21 19:48:19,2026-02-23 14:48:19,111.69,Scooter,Velocita V1,Available,2025-10-20
+41,427,Flat Tire,2026-06-12 09:57:27,2026-06-13 18:57:27,115.99,E-Bike,Cruiser Pro,Available,2025-05-08
+42,385,Dead Battery,2026-01-18 13:44:30,2026-01-18 20:44:30,50.64,E-Bike,Cruiser Pro,In-Use,2025-05-02
+43,218,Dead Battery,2025-08-17 07:39:28,2025-08-18 15:39:28,113.61,E-Bike,Cruiser Pro,In-Use,2025-03-02
+44,145,Vandalism/Graffiti,2026-06-27 06:11:00,2026-06-29 05:11:00,109.76,E-Bike,Cruiser Pro,Available,2025-09-02
+45,306,Brake Malfunction,2026-01-07 01:15:39,2026-01-08 18:15:39,42.81,E-Bike,Cruiser Pro,In-Use,2024-10-19
+46,53,Brake Malfunction,2025-08-15 04:56:07,2025-08-15 18:56:07,46.06,E-Bike,Cruiser Pro,Available,2025-04-12
+47,70,Dead Battery,2026-05-09 13:36:45,2026-05-10 00:36:45,97.22,E-Bike,Cruiser Pro,Available,2026-01-22
+48,453,Dead Battery,2026-06-24 17:37:37,2026-06-26 15:37:37,30.38,E-Bike,Cruiser Pro,Available,2026-06-29
+49,192,Flat Tire,2025-10-07 23:57:13,2025-10-09 06:57:13,76.21,E-Bike,Cruiser Pro,Available,2024-07-20
+50,75,Brake Malfunction,2026-01-08 23:38:13,2026-01-10 13:38:13,38.83,Scooter,Velocita V1,Maintenance,2026-06-07
+51,344,Vandalism/Graffiti,2026-06-05 21:16:05,2026-06-07 02:16:05,64.25,E-Bike,Cruiser Pro,Available,2025-01-07
+52,117,Brake Malfunction,2025-07-12 10:06:49,2025-07-12 21:06:49,146.34,E-Bike,Cruiser Pro,In-Use,2024-08-30
+53,48,Vandalism/Graffiti,2026-06-06 04:30:45,2026-06-07 22:30:45,69.52,E-Bike,Cruiser Pro,Lost,2026-01-27
+54,329,Vandalism/Graffiti,2026-03-23 00:38:49,2026-03-24 14:38:49,80.06,Scooter,Velocita V1,Available,2024-08-23
+55,403,Software Glitch,2026-06-29 23:08:23,2026-07-01 21:08:23,84.66,E-Bike,Cruiser Pro,Available,2025-06-28
+56,157,Software Glitch,2025-09-12 21:40:58,2025-09-14 10:40:58,50.72,Scooter,Velocita V1,Available,2025-01-06
+57,459,Brake Malfunction,2026-06-11 10:50:53,2026-06-12 01:50:53,62.18,Scooter,Velocita V1,Available,2026-04-03
+58,202,Vandalism/Graffiti,2026-05-29 08:32:43,2026-05-30 08:32:43,31.15,Scooter,Velocita V1,Available,2025-01-05
+59,171,Dead Battery,2026-03-05 12:07:37,2026-03-07 10:07:37,29.23,Scooter,Velocita V1,Available,2024-11-15
+60,400,Vandalism/Graffiti,2026-03-21 05:58:18,2026-03-22 05:58:18,126.76,Scooter,Velocita V1,In-Use,2026-03-26
+61,304,Software Glitch,2025-12-18 10:48:25,2025-12-19 22:48:25,120.37,Scooter,Velocita V1,In-Use,2025-12-24
+62,361,Software Glitch,2026-03-07 05:56:46,2026-03-08 12:56:46,29.56,E-Bike,Cruiser Pro,Available,2026-03-11
+63,400,Vandalism/Graffiti,2025-08-11 16:04:47,2025-08-12 08:04:47,81.84,Scooter,Velocita V1,In-Use,2026-03-26
+64,15,Flat Tire,2026-05-05 09:45:12,2026-05-06 00:45:12,44.69,Scooter,Velocita V1,Available,2025-07-23
+65,17,Flat Tire,2026-03-20 15:21:40,2026-03-20 20:21:40,72.89,Scooter,Velocita V1,Maintenance,2026-01-31
+66,350,Brake Malfunction,2025-12-27 11:55:42,2025-12-27 23:55:42,114.52,E-Bike,Cruiser Pro,Available,2026-02-25
+67,232,Flat Tire,2026-04-01 01:50:18,2026-04-02 09:50:18,55.58,E-Bike,Cruiser Pro,Available,2024-08-03
+68,440,Software Glitch,2025-08-28 03:15:49,2025-08-28 12:15:49,55.81,E-Bike,Cruiser Pro,Available,2025-10-18
+69,416,Vandalism/Graffiti,2026-04-27 09:39:00,2026-04-28 18:39:00,86.8,Scooter,Velocita V1,Available,2024-07-02
+70,420,Brake Malfunction,2026-04-13 22:52:17,2026-04-15 06:52:17,18.01,Scooter,Velocita V1,Available,2025-05-10
+71,154,Dead Battery,2026-02-10 11:40:56,2026-02-11 06:40:56,81.47,Scooter,Velocita V1,In-Use,2025-06-25
+72,97,Brake Malfunction,2026-06-06 15:06:54,2026-06-06 23:06:54,70.11,Scooter,Velocita V1,In-Use,2025-09-03
+73,310,Vandalism/Graffiti,2025-08-19 11:37:28,2025-08-19 15:37:28,131.52,E-Bike,Cruiser Pro,Available,2025-07-26
+74,296,Vandalism/Graffiti,2025-08-28 20:31:02,2025-08-29 00:31:02,129.27,E-Bike,Cruiser Pro,Available,2026-04-03
+75,305,Software Glitch,2026-02-15 23:20:32,2026-02-17 09:20:32,118.47,Scooter,Velocita V1,In-Use,2024-07-24
+76,349,Software Glitch,2025-10-14 16:04:57,2025-10-15 04:04:57,43.04,E-Bike,Cruiser Pro,In-Use,2024-12-06
+77,147,Brake Malfunction,2025-07-09 05:01:50,2025-07-10 14:01:50,82.2,E-Bike,Cruiser Pro,In-Use,2025-06-29
+78,241,Vandalism/Graffiti,2026-01-25 02:50:56,2026-01-25 13:50:56,147.0,Scooter,Velocita V1,In-Use,2025-11-05
+79,81,Brake Malfunction,2026-01-14 17:04:32,2026-01-15 05:04:32,130.5,E-Bike,Cruiser Pro,Available,2025-05-21
+80,245,Brake Malfunction,2025-12-30 15:42:20,2025-12-31 23:42:20,16.75,Scooter,Velocita V1,Lost,2025-07-11
+81,473,Vandalism/Graffiti,2025-11-20 17:27:23,2025-11-22 02:27:23,81.29,E-Bike,Cruiser Pro,Available,2025-09-03
+82,456,Flat Tire,2026-02-14 04:40:04,2026-02-14 11:40:04,74.71,Scooter,Velocita V1,Available,2025-01-01
+83,368,Flat Tire,2026-05-30 23:33:40,2026-05-31 05:33:40,75.88,Scooter,Velocita V1,Lost,2026-06-17
+84,241,Brake Malfunction,2025-08-19 03:04:54,2025-08-20 01:04:54,27.55,Scooter,Velocita V1,In-Use,2025-11-05
+85,18,Brake Malfunction,2026-03-17 12:40:15,2026-03-19 01:40:15,148.17,E-Bike,Cruiser Pro,In-Use,2024-07-27
+86,176,Dead Battery,2026-02-14 09:54:22,2026-02-16 09:54:22,65.84,Scooter,Velocita V1,In-Use,2026-01-07
+87,438,Dead Battery,2026-01-30 20:25:30,2026-02-01 03:25:30,56.12,Scooter,Velocita V1,Available,2026-05-25
+88,177,Software Glitch,2026-03-18 14:12:59,2026-03-20 00:12:59,73.52,E-Bike,Cruiser Pro,In-Use,2025-05-31
+89,405,Dead Battery,2025-12-08 00:47:35,2025-12-08 16:47:35,29.44,E-Bike,Cruiser Pro,Available,2025-10-28
+90,357,Software Glitch,2025-10-15 02:41:39,2025-10-17 02:41:39,111.27,Scooter,Velocita V1,Available,2024-11-17
+91,451,Software Glitch,2025-09-26 05:09:17,2025-09-26 13:09:17,37.69,Scooter,Velocita V1,Available,2025-09-25
+92,460,Brake Malfunction,2025-08-26 13:35:58,2025-08-28 02:35:58,126.3,Scooter,Velocita V1,In-Use,2025-06-28
+93,230,Dead Battery,2026-06-04 06:21:57,2026-06-04 19:21:57,32.22,E-Bike,Cruiser Pro,In-Use,2025-10-11
+94,189,Flat Tire,2025-07-17 18:56:30,2025-07-17 21:56:30,100.93,E-Bike,Cruiser Pro,Available,2025-10-26
+95,314,Vandalism/Graffiti,2026-05-18 23:14:31,2026-05-20 01:14:31,46.69,E-Bike,Cruiser Pro,In-Use,2026-02-28
+96,27,Flat Tire,2026-03-09 16:38:39,2026-03-10 06:38:39,90.06,Scooter,Velocita V1,In-Use,2025-04-24
+97,248,Brake Malfunction,2026-01-26 01:47:46,2026-01-27 23:47:46,88.74,E-Bike,Cruiser Pro,In-Use,2026-02-12
+98,25,Vandalism/Graffiti,2026-04-24 04:58:20,2026-04-25 10:58:20,57.65,Scooter,Velocita V1,Available,2025-04-10
+99,416,Dead Battery,2025-10-12 17:17:14,2025-10-13 05:17:14,120.84,Scooter,Velocita V1,Available,2024-07-02
+100,181,Vandalism/Graffiti,2026-03-30 17:39:14,2026-04-01 05:39:14,143.35,E-Bike,Cruiser Pro,Available,2025-08-01
+101,475,Software Glitch,2026-01-22 18:15:22,2026-01-23 01:15:22,92.98,Scooter,Velocita V1,In-Use,2025-07-24
+102,319,Flat Tire,2025-12-16 13:28:28,2025-12-16 19:28:28,136.14,Scooter,Velocita V1,In-Use,2025-07-01
+103,441,Vandalism/Graffiti,2025-08-20 16:11:19,2025-08-20 18:11:19,18.66,E-Bike,Cruiser Pro,In-Use,2024-08-20
+104,464,Software Glitch,2025-12-14 09:45:01,2025-12-14 21:45:01,32.0,E-Bike,Cruiser Pro,In-Use,2025-03-17
+105,252,Vandalism/Graffiti,2026-01-24 15:57:09,2026-01-26 11:57:09,146.38,E-Bike,Cruiser Pro,Lost,2026-06-27
+106,241,Vandalism/Graffiti,2026-06-16 19:51:42,2026-06-17 00:51:42,67.19,Scooter,Velocita V1,In-Use,2025-11-05
+107,266,Brake Malfunction,2025-12-17 02:57:36,2025-12-18 09:57:36,53.55,E-Bike,Cruiser Pro,Maintenance,2025-07-01
+108,290,Brake Malfunction,2025-12-24 15:54:30,2025-12-25 09:54:30,59.89,Scooter,Velocita V1,In-Use,2025-07-27
+109,380,Dead Battery,2026-04-03 21:53:10,2026-04-04 10:53:10,83.58,Scooter,Velocita V1,Maintenance,2025-09-22
+110,348,Brake Malfunction,2025-08-11 03:47:12,2025-08-12 05:47:12,80.75,E-Bike,Cruiser Pro,Maintenance,2026-04-11
+111,251,Brake Malfunction,2026-06-27 02:24:14,2026-06-27 19:24:14,99.47,E-Bike,Cruiser Pro,In-Use,2025-03-13
+112,400,Dead Battery,2025-11-26 03:34:36,2025-11-27 02:34:36,97.93,Scooter,Velocita V1,In-Use,2026-03-26
+113,404,Dead Battery,2025-08-11 07:14:12,2025-08-12 12:14:12,48.45,Scooter,Velocita V1,Available,2025-04-10
+114,183,Vandalism/Graffiti,2025-10-01 04:40:23,2025-10-02 03:40:23,131.04,Scooter,Velocita V1,In-Use,2025-11-05
+115,181,Brake Malfunction,2026-04-05 16:14:56,2026-04-06 06:14:56,74.2,E-Bike,Cruiser Pro,Available,2025-08-01
+116,129,Brake Malfunction,2026-03-07 14:26:26,2026-03-08 09:26:26,138.54,E-Bike,Cruiser Pro,Available,2024-12-16
+117,250,Software Glitch,2025-10-22 15:15:15,2025-10-22 18:15:15,44.85,Scooter,Velocita V1,Maintenance,2024-11-05
+118,341,Dead Battery,2025-08-12 12:58:55,2025-08-14 00:58:55,121.78,E-Bike,Cruiser Pro,Maintenance,2026-06-26
+119,339,Vandalism/Graffiti,2025-09-30 12:51:42,2025-10-01 15:51:42,69.92,E-Bike,Cruiser Pro,Available,2026-04-02
+120,285,Dead Battery,2025-11-21 00:07:13,2025-11-23 00:07:13,110.32,Scooter,Velocita V1,Maintenance,2024-10-03
+121,50,Vandalism/Graffiti,2025-08-28 00:24:54,2025-08-28 11:24:54,23.97,E-Bike,Cruiser Pro,In-Use,2026-03-10
+122,465,Vandalism/Graffiti,2026-03-13 15:17:44,2026-03-15 07:17:44,42.91,Scooter,Velocita V1,Available,2024-08-22
+123,223,Dead Battery,2025-11-02 22:15:53,2025-11-04 04:15:53,137.93,E-Bike,Cruiser Pro,Available,2026-06-10
+124,461,Flat Tire,2026-03-11 03:05:04,2026-03-11 11:05:04,69.48,E-Bike,Cruiser Pro,Lost,2026-01-04
+125,48,Dead Battery,2025-07-21 15:05:43,2025-07-22 07:05:43,23.95,E-Bike,Cruiser Pro,Lost,2026-01-27
+126,460,Software Glitch,2026-06-13 05:53:17,2026-06-13 13:53:17,50.38,Scooter,Velocita V1,In-Use,2025-06-28
+127,162,Software Glitch,2025-09-11 22:44:49,2025-09-13 13:44:49,38.68,E-Bike,Cruiser Pro,Available,2025-10-29
+128,290,Dead Battery,2026-03-18 13:40:34,2026-03-20 09:40:34,20.11,Scooter,Velocita V1,In-Use,2025-07-27
+129,200,Software Glitch,2026-03-05 12:09:19,2026-03-05 14:09:19,106.18,E-Bike,Cruiser Pro,Maintenance,2024-10-13
+130,234,Dead Battery,2026-01-21 11:54:23,2026-01-22 18:54:23,108.45,Scooter,Velocita V1,Maintenance,2025-05-01
+131,420,Dead Battery,2025-11-18 22:52:07,2025-11-20 22:52:07,54.77,Scooter,Velocita V1,Available,2025-05-10
+132,32,Vandalism/Graffiti,2026-01-26 12:02:10,2026-01-27 01:02:10,32.9,E-Bike,Cruiser Pro,Available,2024-11-25
+133,467,Software Glitch,2025-08-29 19:39:18,2025-08-31 03:39:18,131.29,E-Bike,Cruiser Pro,In-Use,2026-05-24
+134,436,Software Glitch,2026-04-09 05:04:28,2026-04-09 06:04:28,99.29,Scooter,Velocita V1,Available,2025-10-27
+135,373,Brake Malfunction,2025-10-21 21:52:26,2025-10-21 22:52:26,83.38,Scooter,Velocita V1,Available,2025-07-13
+136,449,Dead Battery,2025-10-26 21:35:40,2025-10-28 12:35:40,117.48,Scooter,Velocita V1,In-Use,2024-08-16
+137,120,Vandalism/Graffiti,2025-12-21 12:09:46,2025-12-23 08:09:46,25.54,Scooter,Velocita V1,In-Use,2025-10-07
+138,464,Vandalism/Graffiti,2025-07-25 21:29:51,2025-07-26 05:29:51,90.98,E-Bike,Cruiser Pro,In-Use,2025-03-17
+139,414,Software Glitch,2025-10-01 02:34:25,2025-10-01 08:34:25,128.88,E-Bike,Cruiser Pro,Available,2024-10-21
+140,244,Flat Tire,2025-10-13 13:24:31,2025-10-13 15:24:31,42.83,Scooter,Velocita V1,Available,2025-12-24
+141,337,Dead Battery,2026-03-22 07:58:59,2026-03-24 02:58:59,83.91,Scooter,Velocita V1,Maintenance,2025-10-29
+142,323,Flat Tire,2026-06-05 09:09:56,2026-06-07 05:09:56,73.56,Scooter,Velocita V1,In-Use,2024-11-24
+143,260,Software Glitch,2025-08-30 12:14:30,2025-09-01 01:14:30,121.34,E-Bike,Cruiser Pro,Available,2026-04-18
+144,108,Brake Malfunction,2025-09-08 03:51:43,2025-09-08 17:51:43,148.06,Scooter,Velocita V1,In-Use,2025-02-28
+145,429,Vandalism/Graffiti,2025-11-28 13:09:25,2025-11-30 04:09:25,65.58,E-Bike,Cruiser Pro,In-Use,2025-09-13
+146,244,Vandalism/Graffiti,2026-03-04 11:32:44,2026-03-05 21:32:44,139.28,Scooter,Velocita V1,Available,2025-12-24
+147,73,Dead Battery,2026-03-18 20:07:18,2026-03-19 22:07:18,140.83,E-Bike,Cruiser Pro,Available,2025-01-01
+148,483,Vandalism/Graffiti,2026-04-15 20:35:39,2026-04-16 20:35:39,100.56,Scooter,Velocita V1,In-Use,2025-05-20
+149,471,Flat Tire,2025-12-13 07:15:44,2025-12-13 08:15:44,81.19,E-Bike,Cruiser Pro,Maintenance,2024-07-06
+150,161,Vandalism/Graffiti,2026-01-18 08:57:31,2026-01-19 01:57:31,66.93,E-Bike,Cruiser Pro,Available,2024-12-07
+151,434,Dead Battery,2026-03-10 22:46:40,2026-03-12 08:46:40,68.62,E-Bike,Cruiser Pro,Available,2025-05-17
+152,500,Brake Malfunction,2025-10-21 04:38:25,2025-10-22 01:38:25,53.13,E-Bike,Cruiser Pro,In-Use,2025-02-09
+153,345,Vandalism/Graffiti,2026-04-01 09:09:33,2026-04-01 22:09:33,124.89,E-Bike,Cruiser Pro,Available,2024-08-30
+154,341,Brake Malfunction,2025-07-08 08:05:29,2025-07-08 09:05:29,100.15,E-Bike,Cruiser Pro,Maintenance,2026-06-26
+155,132,Software Glitch,2026-05-05 08:03:13,2026-05-06 15:03:13,38.17,E-Bike,Cruiser Pro,Available,2025-05-16
+156,11,Flat Tire,2026-04-25 03:55:58,2026-04-25 16:55:58,129.09,Scooter,Velocita V1,Available,2025-05-06
+157,98,Vandalism/Graffiti,2026-07-04 08:50:00,2026-07-05 08:50:00,54.41,Scooter,Velocita V1,In-Use,2025-05-10
+158,442,Flat Tire,2025-07-30 02:22:58,2025-07-31 10:22:58,109.0,Scooter,Velocita V1,Available,2025-01-07
+159,275,Brake Malfunction,2026-04-18 13:01:28,2026-04-19 00:01:28,137.51,Scooter,Velocita V1,Lost,2025-04-30
+160,200,Vandalism/Graffiti,2025-12-19 09:00:48,2025-12-20 17:00:48,85.73,E-Bike,Cruiser Pro,Maintenance,2024-10-13
+161,436,Software Glitch,2026-03-11 02:08:04,2026-03-12 06:08:04,147.85,Scooter,Velocita V1,Available,2025-10-27
+162,87,Software Glitch,2025-08-23 14:05:21,2025-08-23 18:05:21,35.46,E-Bike,Cruiser Pro,Lost,2024-08-06
+163,9,Dead Battery,2025-10-02 11:13:22,2025-10-03 17:13:22,132.11,E-Bike,Cruiser Pro,Available,2024-11-04
+164,34,Software Glitch,2025-10-21 19:02:29,2025-10-23 09:02:29,20.81,E-Bike,Cruiser Pro,In-Use,2025-11-13
+165,219,Vandalism/Graffiti,2026-01-19 17:19:01,2026-01-21 10:19:01,17.69,E-Bike,Cruiser Pro,Available,2026-05-27
+166,292,Vandalism/Graffiti,2025-08-16 22:38:00,2025-08-18 04:38:00,20.13,E-Bike,Cruiser Pro,Available,2024-10-01
+167,231,Dead Battery,2025-11-23 09:11:14,2025-11-24 22:11:14,68.9,Scooter,Velocita V1,In-Use,2026-01-03
+168,448,Brake Malfunction,2026-05-30 02:58:40,2026-05-31 20:58:40,32.35,E-Bike,Cruiser Pro,Available,2024-07-03
+169,454,Vandalism/Graffiti,2025-10-10 07:16:14,2025-10-11 09:16:14,57.33,E-Bike,Cruiser Pro,In-Use,2026-01-09
+170,204,Dead Battery,2025-10-14 14:36:12,2025-10-15 18:36:12,35.59,E-Bike,Cruiser Pro,Available,2024-11-19
+171,355,Dead Battery,2025-11-16 07:11:03,2025-11-18 02:11:03,60.71,Scooter,Velocita V1,Available,2025-02-17
+172,457,Brake Malfunction,2025-10-17 18:57:53,2025-10-18 11:57:53,82.63,E-Bike,Cruiser Pro,Available,2024-07-14
+173,130,Brake Malfunction,2026-02-16 03:29:35,2026-02-16 09:29:35,78.52,Scooter,Velocita V1,Maintenance,2025-06-28
+174,441,Brake Malfunction,2026-01-12 23:43:49,2026-01-13 17:43:49,135.25,E-Bike,Cruiser Pro,In-Use,2024-08-20
+175,216,Vandalism/Graffiti,2026-02-15 22:44:35,2026-02-16 16:44:35,117.77,E-Bike,Cruiser Pro,In-Use,2026-05-16
+176,143,Flat Tire,2026-02-18 22:42:48,2026-02-19 22:42:48,143.84,Scooter,Velocita V1,Available,2024-12-29
+177,51,Vandalism/Graffiti,2026-05-16 13:45:10,2026-05-17 01:45:10,62.7,E-Bike,Cruiser Pro,In-Use,2025-03-08
+178,282,Dead Battery,2025-10-10 04:53:43,2025-10-10 21:53:43,44.38,Scooter,Velocita V1,Available,2025-01-22
+179,363,Brake Malfunction,2025-07-26 07:40:33,2025-07-27 20:40:33,95.08,Scooter,Velocita V1,In-Use,2025-09-01
+180,134,Vandalism/Graffiti,2026-05-12 02:58:26,2026-05-12 11:58:26,145.28,E-Bike,Cruiser Pro,Available,2026-05-28
+181,184,Software Glitch,2025-09-16 22:17:24,2025-09-17 17:17:24,65.02,E-Bike,Cruiser Pro,In-Use,2025-01-23
+182,252,Brake Malfunction,2026-04-30 09:07:36,2026-05-01 05:07:36,102.48,E-Bike,Cruiser Pro,Lost,2026-06-27
+183,390,Flat Tire,2026-01-17 03:12:50,2026-01-18 13:12:50,100.49,Scooter,Velocita V1,Available,2024-09-13
+184,407,Vandalism/Graffiti,2025-07-23 16:54:16,2025-07-24 13:54:16,66.1,E-Bike,Cruiser Pro,Available,2024-09-29
+185,219,Flat Tire,2026-03-18 00:23:01,2026-03-20 00:23:01,20.91,E-Bike,Cruiser Pro,Available,2026-05-27
+186,302,Brake Malfunction,2026-04-21 13:08:22,2026-04-22 18:08:22,36.52,Scooter,Velocita V1,Lost,2025-02-26
+187,154,Brake Malfunction,2025-07-07 21:36:17,2025-07-09 04:36:17,52.23,Scooter,Velocita V1,In-Use,2025-06-25
+188,294,Dead Battery,2026-01-30 17:03:20,2026-01-31 17:03:20,74.34,E-Bike,Cruiser Pro,Available,2024-07-03
+189,52,Vandalism/Graffiti,2025-12-24 11:43:54,2025-12-26 02:43:54,28.25,E-Bike,Cruiser Pro,Available,2026-05-24
+190,56,Brake Malfunction,2026-02-21 19:55:34,2026-02-23 06:55:34,62.72,E-Bike,Cruiser Pro,Available,2025-06-25
+191,184,Flat Tire,2026-06-22 14:49:55,2026-06-24 01:49:55,63.44,E-Bike,Cruiser Pro,In-Use,2025-01-23
+192,484,Software Glitch,2026-06-03 13:47:27,2026-06-04 22:47:27,22.31,E-Bike,Cruiser Pro,Lost,2025-07-18
+193,168,Vandalism/Graffiti,2026-03-09 13:26:53,2026-03-11 01:26:53,22.76,E-Bike,Cruiser Pro,Available,2024-12-11
+194,252,Flat Tire,2025-07-29 01:42:36,2025-07-29 09:42:36,31.33,E-Bike,Cruiser Pro,Lost,2026-06-27
+195,70,Software Glitch,2025-12-19 05:49:22,2025-12-20 05:49:22,62.18,E-Bike,Cruiser Pro,Available,2026-01-22
+196,32,Brake Malfunction,2025-10-09 18:59:55,2025-10-10 18:59:55,108.61,E-Bike,Cruiser Pro,Available,2024-11-25
+197,471,Flat Tire,2025-08-12 14:58:56,2025-08-12 16:58:56,140.84,E-Bike,Cruiser Pro,Maintenance,2024-07-06
+198,285,Dead Battery,2025-12-28 15:32:56,2025-12-29 10:32:56,85.19,Scooter,Velocita V1,Maintenance,2024-10-03
+199,265,Software Glitch,2025-07-11 09:38:34,2025-07-12 08:38:34,48.92,Scooter,Velocita V1,Lost,2026-06-08
+200,358,Vandalism/Graffiti,2026-04-10 22:40:51,2026-04-12 04:40:51,129.37,Scooter,Velocita V1,In-Use,2025-08-24
+201,240,Brake Malfunction,2026-02-25 19:06:46,2026-02-27 18:06:46,106.61,E-Bike,Cruiser Pro,Available,2025-07-12
+202,367,Dead Battery,2026-01-02 06:24:42,2026-01-04 03:24:42,111.97,E-Bike,Cruiser Pro,Available,2025-12-18
+203,141,Flat Tire,2025-12-08 20:10:40,2025-12-09 12:10:40,142.88,Scooter,Velocita V1,In-Use,2025-11-09
+204,412,Brake Malfunction,2025-09-28 00:28:20,2025-09-28 03:28:20,136.23,Scooter,Velocita V1,Maintenance,2026-06-08
+205,256,Dead Battery,2025-09-14 02:46:30,2025-09-15 11:46:30,116.86,E-Bike,Cruiser Pro,Lost,2024-12-24
+206,65,Software Glitch,2026-01-18 09:45:36,2026-01-19 21:45:36,30.03,Scooter,Velocita V1,Available,2025-05-13
+207,376,Dead Battery,2025-08-13 19:54:59,2025-08-14 11:54:59,108.18,E-Bike,Cruiser Pro,Maintenance,2025-10-19
+208,399,Vandalism/Graffiti,2026-01-29 13:16:14,2026-01-31 01:16:14,124.06,Scooter,Velocita V1,In-Use,2025-05-26
+209,26,Software Glitch,2026-05-23 10:23:49,2026-05-25 09:23:49,94.02,E-Bike,Cruiser Pro,Available,2026-03-21
+210,497,Vandalism/Graffiti,2025-08-16 10:51:30,2025-08-17 13:51:30,50.4,E-Bike,Cruiser Pro,In-Use,2025-08-31
+211,188,Software Glitch,2026-06-14 02:48:51,2026-06-14 15:48:51,34.44,Scooter,Velocita V1,Available,2026-05-21
+212,395,Flat Tire,2025-10-12 02:09:08,2025-10-12 22:09:08,22.18,E-Bike,Cruiser Pro,Available,2025-01-21
+213,257,Software Glitch,2025-07-09 18:30:06,2025-07-10 11:30:06,17.58,E-Bike,Cruiser Pro,Maintenance,2025-02-07
+214,287,Brake Malfunction,2026-02-08 05:47:54,2026-02-09 10:47:54,72.8,E-Bike,Cruiser Pro,In-Use,2026-03-18
+215,70,Brake Malfunction,2025-08-03 19:03:22,2025-08-04 18:03:22,108.35,E-Bike,Cruiser Pro,Available,2026-01-22
+216,406,Brake Malfunction,2025-08-06 05:42:09,2025-08-07 18:42:09,29.45,Scooter,Velocita V1,Available,2025-11-07
+217,93,Dead Battery,2026-03-28 06:59:32,2026-03-29 00:59:32,91.16,E-Bike,Cruiser Pro,Available,2025-07-29
+218,262,Flat Tire,2026-06-12 03:21:16,2026-06-13 16:21:16,125.23,Scooter,Velocita V1,Available,2025-08-09
+219,296,Brake Malfunction,2025-10-19 15:58:36,2025-10-21 08:58:36,52.35,E-Bike,Cruiser Pro,Available,2026-04-03
+220,44,Flat Tire,2026-06-19 12:15:37,2026-06-20 19:15:37,118.87,E-Bike,Cruiser Pro,Available,2024-10-05
+221,213,Vandalism/Graffiti,2025-10-26 23:39:52,2025-10-28 04:39:52,83.82,E-Bike,Cruiser Pro,In-Use,2026-02-17
+222,233,Software Glitch,2025-07-22 16:47:09,2025-07-23 13:47:09,53.23,Scooter,Velocita V1,In-Use,2024-10-31
+223,34,Flat Tire,2025-12-30 02:37:17,2025-12-31 07:37:17,121.45,E-Bike,Cruiser Pro,In-Use,2025-11-13
+224,141,Software Glitch,2025-12-14 06:29:47,2025-12-15 06:29:47,147.03,Scooter,Velocita V1,In-Use,2025-11-09
+225,407,Flat Tire,2025-08-17 09:58:07,2025-08-18 03:58:07,19.44,E-Bike,Cruiser Pro,Available,2024-09-29
+226,270,Dead Battery,2025-07-18 15:02:53,2025-07-19 00:02:53,109.37,Scooter,Velocita V1,Available,2025-09-18
+227,162,Flat Tire,2026-06-22 10:19:19,2026-06-22 11:19:19,76.28,E-Bike,Cruiser Pro,Available,2025-10-29
+228,494,Software Glitch,2026-03-24 14:20:52,2026-03-24 23:20:52,19.99,Scooter,Velocita V1,In-Use,2025-02-22
+229,421,Flat Tire,2026-01-31 05:01:50,2026-02-01 18:01:50,41.25,Scooter,Velocita V1,Available,2025-10-01
+230,413,Software Glitch,2025-08-29 19:41:01,2025-08-31 02:41:01,74.38,Scooter,Velocita V1,In-Use,2024-07-27
+231,54,Software Glitch,2025-09-29 14:12:44,2025-09-30 05:12:44,75.23,E-Bike,Cruiser Pro,In-Use,2024-08-17
+232,481,Dead Battery,2025-08-24 01:49:00,2025-08-24 16:49:00,49.63,Scooter,Velocita V1,Available,2026-01-17
+233,281,Software Glitch,2025-11-07 13:41:39,2025-11-07 17:41:39,25.31,E-Bike,Cruiser Pro,In-Use,2025-10-20
+234,419,Vandalism/Graffiti,2025-07-27 23:47:16,2025-07-29 23:47:16,68.41,Scooter,Velocita V1,In-Use,2026-01-12
+235,218,Vandalism/Graffiti,2026-04-24 11:54:17,2026-04-25 19:54:17,64.93,E-Bike,Cruiser Pro,In-Use,2025-03-02
+236,247,Software Glitch,2026-01-22 01:37:15,2026-01-23 14:37:15,142.47,Scooter,Velocita V1,In-Use,2025-09-30
+237,371,Software Glitch,2025-08-07 15:57:57,2025-08-08 12:57:57,45.7,E-Bike,Cruiser Pro,Available,2024-08-04
+238,402,Flat Tire,2025-10-05 23:40:33,2025-10-07 00:40:33,122.36,Scooter,Velocita V1,Available,2025-01-30
+239,112,Flat Tire,2026-04-27 14:09:54,2026-04-28 14:09:54,102.29,Scooter,Velocita V1,Available,2025-06-06
+240,38,Vandalism/Graffiti,2026-06-18 04:35:40,2026-06-19 02:35:40,59.2,Scooter,Velocita V1,In-Use,2024-12-28
+241,242,Dead Battery,2025-11-06 18:48:53,2025-11-07 20:48:53,108.2,E-Bike,Cruiser Pro,In-Use,2024-07-22
+242,361,Software Glitch,2026-03-27 19:16:58,2026-03-27 20:16:58,36.03,E-Bike,Cruiser Pro,Available,2026-03-11
+243,458,Brake Malfunction,2026-06-15 01:54:37,2026-06-15 23:54:37,137.89,E-Bike,Cruiser Pro,Available,2024-10-24
+244,146,Vandalism/Graffiti,2026-05-25 06:22:25,2026-05-27 06:22:25,78.59,E-Bike,Cruiser Pro,In-Use,2024-12-13
+245,397,Brake Malfunction,2025-08-13 16:55:15,2025-08-13 22:55:15,91.24,E-Bike,Cruiser Pro,In-Use,2025-12-14
+246,104,Brake Malfunction,2025-08-06 22:32:53,2025-08-08 03:32:53,63.64,E-Bike,Cruiser Pro,In-Use,2025-07-20
+247,129,Software Glitch,2026-01-17 18:54:35,2026-01-19 10:54:35,44.68,E-Bike,Cruiser Pro,Available,2024-12-16
+248,203,Brake Malfunction,2026-02-12 09:22:13,2026-02-12 18:22:13,109.64,E-Bike,Cruiser Pro,In-Use,2025-01-08
+249,462,Brake Malfunction,2026-04-15 18:42:27,2026-04-17 04:42:27,38.87,E-Bike,Cruiser Pro,Available,2024-09-25
+250,94,Vandalism/Graffiti,2025-08-17 02:14:46,2025-08-17 11:14:46,118.87,E-Bike,Cruiser Pro,Available,2024-10-05
+251,487,Vandalism/Graffiti,2026-02-23 21:37:37,2026-02-25 17:37:37,34.2,Scooter,Velocita V1,Available,2025-06-02
+252,365,Brake Malfunction,2025-12-26 08:22:15,2025-12-27 01:22:15,142.54,Scooter,Velocita V1,Available,2024-11-14
+253,412,Brake Malfunction,2025-10-31 17:27:26,2025-10-31 22:27:26,62.55,Scooter,Velocita V1,Maintenance,2026-06-08
+254,459,Brake Malfunction,2026-04-04 15:21:40,2026-04-05 07:21:40,52.47,Scooter,Velocita V1,Available,2026-04-03
+255,463,Brake Malfunction,2025-12-11 05:24:26,2025-12-13 02:24:26,145.22,E-Bike,Cruiser Pro,Available,2025-09-23
+256,242,Dead Battery,2026-03-11 23:17:08,2026-03-12 01:17:08,105.32,E-Bike,Cruiser Pro,In-Use,2024-07-22
+257,240,Dead Battery,2025-07-10 00:20:16,2025-07-11 16:20:16,35.4,E-Bike,Cruiser Pro,Available,2025-07-12
+258,298,Vandalism/Graffiti,2026-01-17 23:22:38,2026-01-19 15:22:38,79.99,E-Bike,Cruiser Pro,Available,2025-11-08
+259,82,Software Glitch,2026-06-12 17:45:30,2026-06-13 19:45:30,55.31,Scooter,Velocita V1,Available,2026-05-22
+260,227,Software Glitch,2025-11-12 13:13:14,2025-11-12 14:13:14,103.07,Scooter,Velocita V1,Maintenance,2024-12-04
+261,193,Software Glitch,2025-12-27 23:06:14,2025-12-29 02:06:14,39.38,E-Bike,Cruiser Pro,Available,2026-05-12
+262,420,Software Glitch,2025-12-31 21:17:41,2026-01-02 14:17:41,16.0,Scooter,Velocita V1,Available,2025-05-10
+263,466,Vandalism/Graffiti,2025-11-18 15:58:16,2025-11-20 07:58:16,84.22,E-Bike,Cruiser Pro,Available,2025-12-07
+264,354,Software Glitch,2026-05-29 20:14:56,2026-05-30 06:14:56,134.5,Scooter,Velocita V1,Available,2024-12-26
+265,83,Brake Malfunction,2026-06-04 05:24:26,2026-06-04 21:24:26,66.2,E-Bike,Cruiser Pro,In-Use,2024-09-17
+266,162,Vandalism/Graffiti,2026-05-10 07:07:27,2026-05-11 15:07:27,28.84,E-Bike,Cruiser Pro,Available,2025-10-29
+267,250,Dead Battery,2025-12-01 13:31:03,2025-12-03 04:31:03,140.5,Scooter,Velocita V1,Maintenance,2024-11-05
+268,239,Vandalism/Graffiti,2025-12-11 17:20:04,2025-12-12 05:20:04,20.06,Scooter,Velocita V1,Maintenance,2026-03-07
+269,444,Flat Tire,2026-03-17 11:18:54,2026-03-18 17:18:54,94.69,Scooter,Velocita V1,Maintenance,2024-12-15
+270,331,Flat Tire,2026-04-30 06:56:37,2026-05-02 04:56:37,130.15,E-Bike,Cruiser Pro,In-Use,2025-08-14
+271,461,Software Glitch,2025-12-18 11:45:56,2025-12-19 13:45:56,34.51,E-Bike,Cruiser Pro,Lost,2026-01-04
+272,486,Software Glitch,2026-04-16 06:32:43,2026-04-17 13:32:43,57.21,Scooter,Velocita V1,In-Use,2025-05-31
+273,321,Flat Tire,2026-06-05 13:15:46,2026-06-06 11:15:46,22.88,Scooter,Velocita V1,In-Use,2025-02-16
+274,372,Software Glitch,2026-04-23 09:24:31,2026-04-24 16:24:31,60.0,Scooter,Velocita V1,Available,2025-08-29
+275,412,Software Glitch,2026-02-02 16:01:59,2026-02-03 20:01:59,93.76,Scooter,Velocita V1,Maintenance,2026-06-08
+276,456,Software Glitch,2026-04-02 00:23:11,2026-04-02 03:23:11,123.86,Scooter,Velocita V1,Available,2025-01-01
+277,85,Software Glitch,2026-02-09 05:05:18,2026-02-11 00:05:18,82.42,E-Bike,Cruiser Pro,Available,2026-03-02
+278,376,Flat Tire,2026-03-13 10:08:56,2026-03-13 20:08:56,41.53,E-Bike,Cruiser Pro,Maintenance,2025-10-19
+279,120,Brake Malfunction,2026-05-01 19:52:37,2026-05-02 15:52:37,56.67,Scooter,Velocita V1,In-Use,2025-10-07
+280,255,Brake Malfunction,2025-09-28 08:16:04,2025-09-29 14:16:04,60.17,E-Bike,Cruiser Pro,In-Use,2024-08-17
+281,33,Brake Malfunction,2025-10-13 06:46:38,2025-10-14 09:46:38,22.01,Scooter,Velocita V1,Available,2025-06-19
+282,208,Dead Battery,2026-05-13 23:38:17,2026-05-14 22:38:17,72.97,E-Bike,Cruiser Pro,In-Use,2024-11-09
+283,60,Software Glitch,2025-09-16 21:31:31,2025-09-16 23:31:31,127.62,Scooter,Velocita V1,In-Use,2026-03-12
+284,385,Dead Battery,2026-01-15 06:18:09,2026-01-15 23:18:09,110.24,E-Bike,Cruiser Pro,In-Use,2025-05-02
+285,21,Dead Battery,2026-02-19 07:49:45,2026-02-20 23:49:45,40.94,Scooter,Velocita V1,Available,2025-03-17
+286,472,Brake Malfunction,2025-08-05 07:15:46,2025-08-07 02:15:46,53.9,E-Bike,Cruiser Pro,Available,2024-07-22
+287,303,Brake Malfunction,2026-03-28 07:49:39,2026-03-30 02:49:39,32.08,Scooter,Velocita V1,Available,2025-11-13
+288,166,Flat Tire,2026-04-22 17:50:26,2026-04-23 00:50:26,117.47,Scooter,Velocita V1,In-Use,2025-11-30
+289,52,Vandalism/Graffiti,2026-05-16 18:31:19,2026-05-17 15:31:19,121.04,E-Bike,Cruiser Pro,Available,2026-05-24
+290,197,Brake Malfunction,2025-11-14 19:25:20,2025-11-16 19:25:20,43.29,E-Bike,Cruiser Pro,In-Use,2025-07-01
+291,486,Brake Malfunction,2025-10-17 19:29:28,2025-10-19 12:29:28,118.35,Scooter,Velocita V1,In-Use,2025-05-31
+292,286,Brake Malfunction,2025-12-09 16:55:03,2025-12-10 16:55:03,24.3,E-Bike,Cruiser Pro,Maintenance,2026-02-16
+293,343,Flat Tire,2025-10-27 21:55:07,2025-10-29 18:55:07,19.46,E-Bike,Cruiser Pro,Available,2026-03-15
+294,184,Software Glitch,2025-10-31 16:11:53,2025-11-02 15:11:53,129.65,E-Bike,Cruiser Pro,In-Use,2025-01-23
+295,114,Flat Tire,2025-09-16 11:50:13,2025-09-17 08:50:13,138.76,Scooter,Velocita V1,In-Use,2024-07-24
+296,398,Dead Battery,2026-02-14 05:14:54,2026-02-15 23:14:54,102.08,Scooter,Velocita V1,In-Use,2024-08-12
+297,155,Vandalism/Graffiti,2025-08-07 22:41:51,2025-08-08 18:41:51,98.2,Scooter,Velocita V1,In-Use,2025-07-13
+298,29,Brake Malfunction,2025-09-09 21:54:13,2025-09-10 09:54:13,60.46,E-Bike,Cruiser Pro,Lost,2025-03-31
+299,262,Software Glitch,2025-12-03 05:57:32,2025-12-03 06:57:32,47.92,Scooter,Velocita V1,Available,2025-08-09
+300,228,Vandalism/Graffiti,2026-03-14 10:07:58,2026-03-14 19:07:58,131.17,Scooter,Velocita V1,Available,2025-11-02
